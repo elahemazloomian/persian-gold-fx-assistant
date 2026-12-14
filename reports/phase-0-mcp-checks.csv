@@ -1,0 +1,2 @@
+server,reachable,check_method,permissions,check_date,notes
+divar,yes,tools/list request,read-only and no API key,2026-12-14,tool list saved in reports/divar-tools.json
