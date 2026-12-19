@@ -9,3 +9,4 @@
 7. The TGJU page footer says copying content needs written consent. Status: terms and web service pages still to read.
 8. The price changed between runs and the page gives only a time of day. Decision: always store our own retrieval time.
 9. Live test showed a gap: the staleness check only measures the age of OUR copy, but the site time (19:59:58) was from the previous evening, about 14 hours old, and no warning appeared. Cause: the site gives a time of day without a date. Next step: if the site time is later than the current Tehran time, it must be from a previous day, so warn.
+12. Site time repeats daily: the same time of day (about 19:59) appeared in the morning and in the evening, so after that hour we cannot tell today from yesterday. The warning only gives a MINIMUM age and can understate it. Guess (not confirmed): the site stores a daily closing quote. Idea for later: read a date from the archive table on the page.
