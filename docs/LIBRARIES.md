@@ -1,0 +1,7 @@
+# Libraries log
+
+- numpy: arrays and math; used to compare sentence vectors (comes with fastembed)
+- fastembed: turns sentences into vectors (embeddings) on the laptop
+- qdrant-client: stores the vectors and finds the nearest ones
+- httpx[socks] and pysocks: send web requests, and understand the SOCKS proxy
+- beautifulsoup4: reads the structure of an HTML page to extract values

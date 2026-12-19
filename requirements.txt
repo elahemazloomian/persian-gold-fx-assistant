@@ -1,2 +1,8 @@
 fastembed
 qdrant-client
+httpx[socks]
+pysocks
+beautifulsoup4
+httpx[socks]
+pysocks
+beautifulsoup4
