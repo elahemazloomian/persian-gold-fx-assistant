@@ -15,5 +15,7 @@ def can_visit(site, page_url):
     # 3) Ask: is our bot allowed to open this page?
     return rules.can_fetch(BOT_NAME, page_url)
 
+print(can_visit("https://www.tgju.org", "https://www.tgju.org/currency"))
 print(can_visit("https://www.tgju.org", "https://www.tgju.org/gold-chart"))
+print(can_visit("https://www.tgju.org", "https://www.tgju.org/profile/price_dollar_rl"))
 print(can_visit("https://www.estjt.ir", "https://www.estjt.ir/price/"))
