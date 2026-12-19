@@ -4,6 +4,9 @@ from src.tools.site_time import check_site_time
 
 MAX_AGE_MINUTES = 15
 FIELD_NAMES_FA = {"value": "قیمت", "unit": "واحد", "site_time": "زمان ثبت"}
+FIELD_NAMES_FA = {"value": "قیمت", "unit": "واحد پولی", "volume_unit": "واحد حجمی", "site_time": "زمان ثبت"}
+VOLUME_UNITS_FA = {"gram": "گرم", "banknote": "اسکناس"}
+
 
 def get_rate(html, item, source_url, now=None):
     result = parse_price_page(html, item, source_url)
@@ -32,6 +35,7 @@ def format_answer(result, label):
 
     text = (
         f"{label}: {result['value']:,} ریال\n"
+        f"واحد حجمی: {VOLUME_UNITS_FA[result['volume_unit']]}\n"
         f"منبع: {result['source_url']}\n"
         f"زمان ثبت در سایت: {result['site_time']}"
     )

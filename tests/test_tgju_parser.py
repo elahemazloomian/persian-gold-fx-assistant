@@ -23,3 +23,15 @@ def test_unknown_unit_is_not_guessed():
     result = parse_price_page(html, "dollar", "fixture://toman")
     assert result["status"] == "missing"
     assert "unit" in result["missing_fields"]
+    
+    
+    
+def test_volume_unit_is_read():
+    result = parse_price_page(read("dollar_page_ok.html"), "gold", "fixture://ok")
+    assert result["volume_unit"] == "gram"
+
+def test_unknown_volume_unit_is_not_guessed():
+    html = read("dollar_page_ok.html").replace("گرم", "قطعه")
+    result = parse_price_page(html, "gold", "fixture://piece")
+    assert result["status"] == "missing"
+    assert "volume_unit" in result["missing_fields"]

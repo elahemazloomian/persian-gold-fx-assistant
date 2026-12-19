@@ -29,3 +29,7 @@ def test_missing_unit_gives_no_number():
     answer = format_answer(result, "دلار")
     assert "2,865,000" not in answer
     assert "واحد" in answer
+    
+def test_answer_states_the_volume_unit():
+    result = get_rate(read("dollar_page_ok.html"), "gold", "fixture://ok", now=NOW)
+    assert "واحد حجمی: گرم" in format_answer(result, "طلا")
