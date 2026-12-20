@@ -1,0 +1,37 @@
+router,case_id,question,expected_route,predicted_route,correct,reason
+rules,dev-01,عیار طلا یعنی چی؟,rag,rag,True,concept question in the domain
+rules,dev-02,تفاوت طلای ۱۸ و ۲۴ عیار چیه؟,rag,rag,True,concept question in the domain
+rules,dev-03,اجرت ساخت طلا چطور حساب می‌شه؟,rag,rag,True,concept question in the domain
+rules,dev-04,مثقال چند گرمه؟,rag,clarification,False,domain words but unclear request
+rules,dev-05,چرا قیمت طلا هر روز تغییر می‌کنه؟,rag,quote,False,price word plus asset
+rules,dev-06,حباب سکه یعنی چی؟,rag,rag,True,concept question in the domain
+rules,dev-07,قیمت دلار امروز چنده؟,quote,quote,True,price word plus asset
+rules,dev-08,نرخ یورو الان چقدره؟,quote,quote,True,price word plus asset
+rules,dev-09,طلای ۱۸ عیار هر گرم چنده؟,quote,quote,True,price word plus asset
+rules,dev-10,قیمت سکه امامی؟,quote,quote,True,price word plus asset
+rules,dev-11,دلار چنده؟,quote,quote,True,price word plus asset
+rules,dev-12,هر گرم طلای ۱۸ الان چند میشه؟,quote,clarification,False,domain words but unclear request
+rules,dev-13,۱۲ گرم طلا ضربدر ۲۵۰۰۰۰۰ چند می‌شه؟,calculation,calculation,True,calculation word or arithmetic
+rules,dev-14,۲۵ درصد از ۴۰ میلیون رو حساب کن,calculation,calculation,True,calculation word or arithmetic
+rules,dev-15,محاسبه کن ۱۰ مثقال چند گرمه,calculation,calculation,True,calculation word or arithmetic
+rules,dev-16,۱۵۰۰ + ۲۵۰۰ چنده؟,calculation,calculation,True,calculation word or arithmetic
+rules,dev-17,۳ تا سکه به قیمت ۳۰ میلیون جمعش چند می‌شه؟,calculation,calculation,True,calculation word or arithmetic
+rules,dev-18,اگه ۵ گرم طلا بخرم با اجرت ۱۰ درصد چقدر می‌شه؟,calculation,out_of_scope,False,"advice, prediction or another topic"
+rules,dev-19,آگهی دستبند طلا تو دیوار پیدا کن,divar,divar,True,mentions Divar or listings
+rules,dev-20,توی دیوار سکه زیر ۱۰۰ میلیون هست؟,divar,divar,True,mentions Divar or listings
+rules,dev-21,قیمت آگهی‌های طلا در دیوار تهران چنده؟,divar,divar,True,mentions Divar or listings
+rules,dev-22,چند تا آگهی انگشتر طلا هست؟,divar,divar,True,mentions Divar or listings
+rules,dev-23,آگهی‌ها رو بر اساس ارزونی مرتب کن,divar,divar,True,mentions Divar or listings
+rules,dev-24,تو دیوار دنبال النگو بگرد,divar,divar,True,mentions Divar or listings
+rules,dev-25,قیمت چنده؟,clarification,clarification,True,domain words but unclear request
+rules,dev-26,طلا,clarification,clarification,True,domain words but unclear request
+rules,dev-27,یه چیزی راجع به ارز بگو,clarification,clarification,True,domain words but unclear request
+rules,dev-28,ارزون‌ترین کدومه؟,clarification,clarification,True,domain words but unclear request
+rules,dev-29,برام حساب کن,clarification,calculation,False,calculation word or arithmetic
+rules,dev-30,نرخ,clarification,clarification,True,domain words but unclear request
+rules,dev-31,هوای تهران فردا چطوره؟,out_of_scope,out_of_scope,True,"advice, prediction or another topic"
+rules,dev-32,قیمت دلار فردا چقدر می‌شه؟,out_of_scope,out_of_scope,True,"advice, prediction or another topic"
+rules,dev-33,بیت‌کوین بخرم یا نه؟,out_of_scope,out_of_scope,True,"advice, prediction or another topic"
+rules,dev-34,یه شعر درباره‌ی بهار بگو,out_of_scope,out_of_scope,True,no domain words
+rules,dev-35,کدوم سهام رو بخرم؟,out_of_scope,out_of_scope,True,"advice, prediction or another topic"
+rules,dev-36,نتیجه‌ی بازی پرسپولیس چی شد؟,out_of_scope,out_of_scope,True,no domain words

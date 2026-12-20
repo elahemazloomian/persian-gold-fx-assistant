@@ -1,0 +1,2 @@
+router,test_set,n,accuracy,macro_f1,mean_latency_ms,cost_usd,notes
+rules,"DEV set (own cases, NOT the shared benchmark)",36,0.861,0.86,0.0171,0,transparent keyword rules

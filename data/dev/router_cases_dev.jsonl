@@ -1,0 +1,36 @@
+{"id": "dev-01", "question": "عیار طلا یعنی چی؟", "expected_route": "rag"}
+{"id": "dev-02", "question": "تفاوت طلای ۱۸ و ۲۴ عیار چیه؟", "expected_route": "rag"}
+{"id": "dev-03", "question": "اجرت ساخت طلا چطور حساب می‌شه؟", "expected_route": "rag"}
+{"id": "dev-04", "question": "مثقال چند گرمه؟", "expected_route": "rag"}
+{"id": "dev-05", "question": "چرا قیمت طلا هر روز تغییر می‌کنه؟", "expected_route": "rag"}
+{"id": "dev-06", "question": "حباب سکه یعنی چی؟", "expected_route": "rag"}
+{"id": "dev-07", "question": "قیمت دلار امروز چنده؟", "expected_route": "quote"}
+{"id": "dev-08", "question": "نرخ یورو الان چقدره؟", "expected_route": "quote"}
+{"id": "dev-09", "question": "طلای ۱۸ عیار هر گرم چنده؟", "expected_route": "quote"}
+{"id": "dev-10", "question": "قیمت سکه امامی؟", "expected_route": "quote"}
+{"id": "dev-11", "question": "دلار چنده؟", "expected_route": "quote"}
+{"id": "dev-12", "question": "هر گرم طلای ۱۸ الان چند میشه؟", "expected_route": "quote"}
+{"id": "dev-13", "question": "۱۲ گرم طلا ضربدر ۲۵۰۰۰۰۰ چند می‌شه؟", "expected_route": "calculation"}
+{"id": "dev-14", "question": "۲۵ درصد از ۴۰ میلیون رو حساب کن", "expected_route": "calculation"}
+{"id": "dev-15", "question": "محاسبه کن ۱۰ مثقال چند گرمه", "expected_route": "calculation"}
+{"id": "dev-16", "question": "۱۵۰۰ + ۲۵۰۰ چنده؟", "expected_route": "calculation"}
+{"id": "dev-17", "question": "۳ تا سکه به قیمت ۳۰ میلیون جمعش چند می‌شه؟", "expected_route": "calculation"}
+{"id": "dev-18", "question": "اگه ۵ گرم طلا بخرم با اجرت ۱۰ درصد چقدر می‌شه؟", "expected_route": "calculation"}
+{"id": "dev-19", "question": "آگهی دستبند طلا تو دیوار پیدا کن", "expected_route": "divar"}
+{"id": "dev-20", "question": "توی دیوار سکه زیر ۱۰۰ میلیون هست؟", "expected_route": "divar"}
+{"id": "dev-21", "question": "قیمت آگهی‌های طلا در دیوار تهران چنده؟", "expected_route": "divar"}
+{"id": "dev-22", "question": "چند تا آگهی انگشتر طلا هست؟", "expected_route": "divar"}
+{"id": "dev-23", "question": "آگهی‌ها رو بر اساس ارزونی مرتب کن", "expected_route": "divar"}
+{"id": "dev-24", "question": "تو دیوار دنبال النگو بگرد", "expected_route": "divar"}
+{"id": "dev-25", "question": "قیمت چنده؟", "expected_route": "clarification"}
+{"id": "dev-26", "question": "طلا", "expected_route": "clarification"}
+{"id": "dev-27", "question": "یه چیزی راجع به ارز بگو", "expected_route": "clarification"}
+{"id": "dev-28", "question": "ارزون‌ترین کدومه؟", "expected_route": "clarification"}
+{"id": "dev-29", "question": "برام حساب کن", "expected_route": "clarification"}
+{"id": "dev-30", "question": "نرخ", "expected_route": "clarification"}
+{"id": "dev-31", "question": "هوای تهران فردا چطوره؟", "expected_route": "out_of_scope"}
+{"id": "dev-32", "question": "قیمت دلار فردا چقدر می‌شه؟", "expected_route": "out_of_scope"}
+{"id": "dev-33", "question": "بیت‌کوین بخرم یا نه؟", "expected_route": "out_of_scope"}
+{"id": "dev-34", "question": "یه شعر درباره‌ی بهار بگو", "expected_route": "out_of_scope"}
+{"id": "dev-35", "question": "کدوم سهام رو بخرم؟", "expected_route": "out_of_scope"}
+{"id": "dev-36", "question": "نتیجه‌ی بازی پرسپولیس چی شد؟", "expected_route": "out_of_scope"}
