@@ -1,5 +1,5 @@
 import httpx
-from src.tools.rate_tool import get_rate, format_answer
+from src.tools.rate_extractor import get_rate, format_answer
 
 URL = "https://www.tgju.org/profile/price_dollar_rl"
 HEADERS = {"User-Agent": "elahe-edu-bot (student project)"}

@@ -1,7 +1,7 @@
 import sys
 import httpx
 from bs4 import BeautifulSoup
-from src.tools.rate_tool import get_rate, format_answer
+from src.tools.rate_extractor import get_rate, format_answer
 
 slug = sys.argv[1]  # the word you type after the file name
 url = f"https://www.tgju.org/profile/{slug}"

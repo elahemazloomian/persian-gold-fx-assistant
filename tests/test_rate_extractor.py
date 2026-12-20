@@ -1,6 +1,6 @@
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
-from src.tools.rate_tool import get_rate, format_answer
+from src.tools.rate_extractor import get_rate, format_answer
 
 FIXTURES = Path("data/fixtures")
 NOW = datetime(2026, 12, 19, 6, 30, tzinfo=timezone.utc)  # 10:00 in Tehran
