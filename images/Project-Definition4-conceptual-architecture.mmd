@@ -1,0 +1,14 @@
+flowchart TD
+  U["User question (Persian)"] --> R{"Router: rules / LLM / Jev"}
+  R -->|knowledge| RET["Retriever: Qdrant + reranker"]
+  RET --> GEN["Answer from retrieved chunks, with citations"]
+  R -->|quote| RATE["Rate extractor (TGJU / Estjt / fixture)"]
+  R -->|calculation| CALC["Deterministic calculator"]
+  R -->|Divar| DIV["Divar MCP search (read-only)"]
+  R -->|unclear| CLAR["Ask for clarification"]
+  R -->|out of scope| ABST["Abstain or explain limit"]
+  GEN --> OUT["Answer: source, time, warnings"]
+  RATE --> OUT
+  CALC --> OUT
+  DIV --> OUT
+  OUT -.->|only if user confirms| GM["Gmail MCP: create draft"]

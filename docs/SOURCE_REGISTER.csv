@@ -2,7 +2,7 @@ url,owner,purpose,permission_evidence,access_route,content_type,check_date
 https://www.estjt.ir/2024/09/30/%D8%A7%D8%B7%D9%84%D8%A7%D8%B9%DB%8C%D9%87-5-%D9%82%D9%88%D8%A7%D9%86%DB%8C%D9%86-%D9%88-%D9%85%D9%82%D8%B1%D8%B1%D8%A7%D8%AA-%D8%B5%D9%86%D9%81%DB%8C%D8%A7%D8%AD%D8%B1%D8%A7%D8%B2-%D9%87%D9%88%DB%8C/,Tehran Gold Union,union rules,pending instructor approval,not crawled yet,notice,2026-12-14
 https://www.tgju.org/gold-chart,TGJU,gold prices,pending instructor approval,not crawled yet,rate page,2026-12-14
 https://www.tgju.org/profile/price_dollar_rl,TGJU,dollar price page,robots.txt allows; class chat suggested; site terms not read yet,crawl (one page per request),rate page,2026-12-19
-https://www.tgju.org/profile/geram18,TGJU,gold 18k price page,robots.txt not checked yet; site terms not read yet,crawl (one page per request),rate page,2026-12-19
+https://www.tgju.org/profile/geram18,TGJU,gold 18k price page,robots.txt allows (crawler check 2026-12-20); site terms not read yet,crawl (one page per request),rate page,2026-12-19
 https://www.tgju.org/terms,TGJU,site terms to read,public page,read manually,terms,2026-12-19
 https://www.tgju.org/api,TGJU,official web service info,public page,read manually,service info,2026-12-19
-https://www.tgju.org/profile/price_eur,TGJU,euro price page,robots.txt not checked yet; site terms not read yet,crawl (one page per request),rate page,2026-12-20
+https://www.tgju.org/profile/price_eur,TGJU,euro price page,robots.txt allows (crawler check 2026-12-20); site terms not read yet,crawl (one page per request),rate page,2026-12-20
