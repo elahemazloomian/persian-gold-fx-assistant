@@ -3,7 +3,6 @@ from src.tools.freshness import is_stale
 from src.tools.site_time import check_site_time
 
 MAX_AGE_MINUTES = 15
-FIELD_NAMES_FA = {"value": "قیمت", "unit": "واحد", "site_time": "زمان ثبت"}
 FIELD_NAMES_FA = {"value": "قیمت", "unit": "واحد پولی", "volume_unit": "واحد حجمی", "site_time": "زمان ثبت"}
 VOLUME_UNITS_FA = {"gram": "گرم", "banknote": "اسکناس"}
 

@@ -4,3 +4,13 @@ __pycache__/
 *.log
 qdrant_data/
 data/raw/
+credentials*.json
+gcp-oauth.keys.json
+*.key
+*.pem
+token*.json
+credentials*.json
+gcp-oauth.keys.json
+*.key
+*.pem
+token*.json

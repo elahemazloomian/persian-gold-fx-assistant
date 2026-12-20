@@ -11,3 +11,15 @@
 9. Live test showed a gap: the staleness check only measures the age of OUR copy, but the site time (19:59:58) was from the previous evening, about 14 hours old, and no warning appeared. Cause: the site gives a time of day without a date. Next step: if the site time is later than the current Tehran time, it must be from a previous day, so warn.
 12. Site time repeats daily: the same time of day (about 19:59) appeared in the morning and in the evening, so after that hour we cannot tell today from yesterday. The warning only gives a MINIMUM age and can understate it. Guess (not confirmed): the site stores a daily closing quote. Idea for later: read a date from the archive table on the page.
     Elahe's hypothesis (not confirmed): the site does its last price update around 20:00 and then stops. To check: compare with the dated archive table on the page.
+
+## Problem 13: site shows a date instead of a time (2026-12-20)
+- What happened: at about 09:24 Tehran time the "last trade" cell of all three pages showed a date (28 Azar) with no time of day. The parser returned site_time_check = unknown and warned.
+- How we found it: the first full crawl report (reports/phase-0-rate-extraction.csv).
+- Fix for now: none needed for safety (the answer says it could not check). Planned: read the Persian date and compare it with today's Tehran date.
+- Lesson: the site has at least two formats (time only, date only). When is each shown? Still unconfirmed.
+
+## Problem 14: duplicate source row crawled twice (2026-12-20)
+- What happened: the euro page was fetched twice and appeared twice in the CSV and the crawl records, with the same content hash.
+- How we found it: two identical lines in the crawl output.
+- Fix: removed the duplicate row from docs/SOURCE_REGISTER.csv.
+- Lesson: the register controls the crawler, so a duplicate row means a duplicate request. Check the register after editing it.

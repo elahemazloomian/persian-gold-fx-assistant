@@ -1,0 +1,4 @@
+item,source_url,crawl_status,parse_status,missing_fields,value,unit,volume_unit,site_time,retrieved_at,our_copy_stale,site_time_check,min_age_minutes,warnings,sha256,raw_path
+dollar,https://www.tgju.org/profile/price_dollar_rl,ok,ok,,2875000,IRR,banknote,۲۸ آذر,2026-12-20T05:59:18.589588+00:00,False,unknown,,نتونستم زمان ثبت سایت رو بررسی کنم.,9a1c5ac7b0d7b28c2a7d412890b2e05dd57449bd86dd46e3584cd78c33c2da16,data/raw/price_dollar_rl.html
+gold18,https://www.tgju.org/profile/geram18,ok,ok,,252027000,IRR,gram,۲۸ آذر,2026-12-20T05:59:18.709016+00:00,False,unknown,,نتونستم زمان ثبت سایت رو بررسی کنم.,b0cb1b044c41405173e37515f66b8a8580fdf6e8b5e39497143d0908e1b5543b,data/raw/geram18.html
+euro,https://www.tgju.org/profile/price_eur,ok,ok,,3093400,IRR,banknote,۲۸ آذر,2026-12-20T05:59:18.798139+00:00,False,unknown,,نتونستم زمان ثبت سایت رو بررسی کنم.,30e289a7923c3d16241ec18b1cfea7ea734a60d26441795243e90e033775726c,data/raw/price_eur.html
