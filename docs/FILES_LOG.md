@@ -28,3 +28,6 @@ Kept so the phase reports can describe every file honestly. "Given by Claude" me
 | `reports/phase-1-routes.csv`, `phase-1-metrics.csv`, `phase-1-confusion-rules.csv` | 12-20 | Phase 1 reports (generated) | Per-case results, accuracy and macro-F1 of the rule router (0.861 and 0.860 on the DEV set), confusion matrix |
 
 Result of rules on DEV set: accuracy 0.861, macro-F1 0.860, n=36. This is not an official number.
+| `src/llm/client.py` | 12-20 | One client for free LLM providers. Given by Claude | Sends chat requests to OpenAI-compatible APIs, caches every answer on disk, counts requests per UTC day and stops at our cap, reads keys from files in the home folder |
+| `src/llm/check_providers.py` | 12-20 | Find out which providers work from Elahe's network. Given by Claude | Lists models per provider; `ping` sends one small test message |
+| `tests/test_llm_client.py` | 12-20 | Prove the client rules. Given by Claude | 4 tests: cache key depends on all inputs, repeated call uses cache and costs no quota, daily cap stops requests, missing key gives a clear error |
