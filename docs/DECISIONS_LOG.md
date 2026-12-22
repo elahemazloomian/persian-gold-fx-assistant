@@ -12,3 +12,9 @@
 - Reasons: budget; the three providers share one API format; free quotas are small (OpenRouter 50 per day), so every answer is cached on disk and a daily cap stops us early.
 - Roles: embeddings and cross-encoder reranker stay local (no quota). LLM router, generator and judge use the API; generator and judge come from different model families.
 - Open: Iran access to each provider is unconfirmed; the model for each role is chosen by measured results on the project cases.
+
+## Decision: LLM router candidates and batching (2026-12-22)
+- Candidates: gpt-oss-120b and qwen3.8-27b (Groq), gemma-4-31b-it and nemotron-3-ultra (Requesty). All answered a one-question smoke test.
+- OpenRouter free models left out for now: both returned HTTP 429 (cause unconfirmed).
+- 12 questions per request to save quota; latency per question is therefore an average, not a single-call latency.
+- DEV results only guide development; they are not official.
