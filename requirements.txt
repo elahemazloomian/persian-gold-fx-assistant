@@ -7,3 +7,4 @@ httpx[socks]
 pysocks
 beautifulsoup4
 pytest
+jsonschema

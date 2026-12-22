@@ -1,0 +1,113 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "type": "object",
+ "required": [
+  "chunk_id",
+  "document_id",
+  "source_id",
+  "source_uri",
+  "source_title",
+  "source_type",
+  "publisher",
+  "permission_status",
+  "language",
+  "retrieved_at",
+  "document_hash",
+  "section_path",
+  "chunk_index",
+  "chunker_name",
+  "chunker_version",
+  "chunk_size_chars",
+  "overlap_chars",
+  "text",
+  "published_at",
+  "char_start",
+  "char_end",
+  "content_kind",
+  "table_id",
+  "ocr_method",
+  "ocr_quality"
+ ],
+ "properties": {
+  "chunk_id": {
+   "type": "string",
+   "minLength": 1
+  },
+  "document_id": {
+   "type": "string",
+   "minLength": 1
+  },
+  "source_id": {
+   "type": "string",
+   "minLength": 1
+  },
+  "source_uri": {
+   "type": "string",
+   "minLength": 1
+  },
+  "source_title": {
+   "type": "string",
+   "minLength": 1
+  },
+  "source_type": {
+   "type": "string",
+   "minLength": 1
+  },
+  "publisher": {
+   "type": "string",
+   "minLength": 1
+  },
+  "permission_status": {
+   "type": "string",
+   "minLength": 1
+  },
+  "language": {
+   "type": "string",
+   "minLength": 1
+  },
+  "retrieved_at": {
+   "type": "string",
+   "minLength": 1
+  },
+  "document_hash": {
+   "type": "string",
+   "minLength": 1
+  },
+  "section_path": {
+   "type": "string",
+   "minLength": 1
+  },
+  "chunk_index": {
+   "type": "integer",
+   "minimum": 0
+  },
+  "chunker_name": {
+   "type": "string",
+   "minLength": 1
+  },
+  "chunker_version": {
+   "type": "string",
+   "minLength": 1
+  },
+  "chunk_size_chars": {
+   "type": "integer",
+   "minimum": 0
+  },
+  "overlap_chars": {
+   "type": "integer",
+   "minimum": 0
+  },
+  "text": {
+   "type": "string",
+   "minLength": 1
+  },
+  "published_at": {},
+  "char_start": {},
+  "char_end": {},
+  "content_kind": {},
+  "table_id": {},
+  "ocr_method": {},
+  "ocr_quality": {}
+ },
+ "additionalProperties": false
+}

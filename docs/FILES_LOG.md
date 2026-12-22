@@ -52,3 +52,6 @@ Result of rules on DEV set: accuracy 0.861, macro-F1 0.860, n=36. This is not an
 | `src/ingestion/ocr_images.py` | 12-22 | Read the scanned invoice page. Given by Claude | Downloads image-only pages, runs Tesseract (fas), flags low confidence |
 | `tests/test_ocr_images.py` | 12-22 | Prove the OCR parsing. Given by Claude | 2 tests: line grouping, zero confidence |
 | `src/ingestion/fetch_estjt.py` and its test (update) | 12-22 | Fix Problem 21. Given by Claude | Image-only pages are marked NEEDS_OCR |
+| `src/ingestion/chunkers.py`, `build_kb.py`, `tests/test_chunkers.py` | 12-22 | Phase 0 vector KB and Phase 2 chunkers. Given by Claude | Two chunkers, metadata, Qdrant collections, test queries |
+| `docs/CHUNK_METADATA_SCHEMA.json` | 12-22 | Required artifact. Given by Claude | Rules every chunk must follow |
+| `data/processed/chunks.jsonl`, `reports/phase-0-vector-retrieval.csv` | 12-22 | Generated | Chunks with metadata and retrieval examples |

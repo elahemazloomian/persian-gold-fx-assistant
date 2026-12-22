@@ -1,0 +1,13 @@
+strategy,model,query,expected,rank_of_expected_top3,top1_title,top1_chunk_id,top1_score
+fixed,sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2,چرا دو سکه با وزن و عیار یکسان قیمت متفاوت دارند؟,سکه,1,چرا سکه‌ها با وجود وزن و عیار یکسان، قیمت متفاوت دارند؟,estjt-73499af081-fixed-015-b4ce19e6,0.646
+fixed,sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2,حباب طلا یعنی چی؟,حباب,2,چرا سکه‌ها با وجود وزن و عیار یکسان، قیمت متفاوت دارند؟,estjt-73499af081-fixed-001-485f3fa9,0.466
+fixed,sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2,در فاکتور طلا چه چیزهایی باید نوشته شود؟,فاکتور,,هشدار نسبت به خرید طلای تقلبی و عیار پایین/ تنها خرید حضوری از واحدهای دارای جواز صنفی، امن و قابل پیگیری است,estjt-0cb2956591-fixed-011-0c04c2d1,0.641
+fixed,sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2,چطور طلای تقلبی نخرم؟,تقلبی,1,هشدار نسبت به خرید طلای تقلبی و عیار پایین/ تنها خرید حضوری از واحدهای دارای جواز صنفی، امن و قابل پیگیری است,estjt-0cb2956591-fixed-001-a2315678,0.706
+fixed,sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2,مالیات بر ارزش افزوده طلافروشان چقدر است؟,مالیات,1,نرخ مالیات برارزش افزوده طلافروشان در سال 1405,estjt-aff3926c32-fixed-000-d58058ac,0.825
+fixed,sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2,پایتخت فرانسه کجاست؟,,,حباب طلا چگونه منفی شد؟,estjt-0d96ca035c-fixed-008-de4b0147,0.148
+structure,sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2,چرا دو سکه با وزن و عیار یکسان قیمت متفاوت دارند؟,سکه,1,چرا سکه‌ها با وجود وزن و عیار یکسان، قیمت متفاوت دارند؟,estjt-73499af081-structure-004-2b8faf2a,0.621
+structure,sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2,حباب طلا یعنی چی؟,حباب,2,چرا سکه‌ها با وجود وزن و عیار یکسان، قیمت متفاوت دارند؟,estjt-73499af081-structure-001-9d00bc16,0.507
+structure,sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2,در فاکتور طلا چه چیزهایی باید نوشته شود؟,فاکتور,,هشدار نسبت به خرید طلای تقلبی و عیار پایین/ تنها خرید حضوری از واحدهای دارای جواز صنفی، امن و قابل پیگیری است,estjt-0cb2956591-structure-012-e4056489,0.642
+structure,sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2,چطور طلای تقلبی نخرم؟,تقلبی,1,هشدار نسبت به خرید طلای تقلبی و عیار پایین/ تنها خرید حضوری از واحدهای دارای جواز صنفی، امن و قابل پیگیری است,estjt-0cb2956591-structure-001-c8e7e90e,0.677
+structure,sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2,مالیات بر ارزش افزوده طلافروشان چقدر است؟,مالیات,1,نرخ مالیات برارزش افزوده طلافروشان در سال 1405,estjt-aff3926c32-structure-001-56714c73,0.79
+structure,sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2,پایتخت فرانسه کجاست؟,,,چرا سکه‌ها با وجود وزن و عیار یکسان، قیمت متفاوت دارند؟,estjt-73499af081-structure-014-9808b364,0.149

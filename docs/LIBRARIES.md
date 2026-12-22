@@ -8,3 +8,4 @@
 - pytest: runs automatic tests; each test is a small question with a known answer
 
 - tesseract-ocr and tesseract-ocr-fas (system packages): why: one source page is a scanned image. General use: free offline OCR.
+- jsonschema: why: validate every chunk against our metadata schema. General use: checking JSON data.
