@@ -20,12 +20,13 @@ TITLES = ["چرا سکه‌ها با وجود وزن و عیار یکسان", "�
 
 def to_record(post, retrieved_at):
     soup = BeautifulSoup(post["content"]["rendered"], "html.parser")
+    images = [img["src"] for img in soup.find_all("img") if img.get("src")]
     for tag in soup(["script", "style", "iframe"]):
         tag.decompose()
     lines = (" ".join(line.split()) for line in soup.get_text("\n").split("\n"))
     text = "\n".join(line for line in lines if line)
     return {"url": post["link"], "title": BeautifulSoup(post["title"]["rendered"], "html.parser").get_text(),
-            "published": post["date"], "retrieved_at": retrieved_at, "text": text,
+            "published": post["date"], "images": images, "needs_ocr": not text and bool(images), "retrieved_at": retrieved_at, "text": text,
             "sha256": hashlib.sha256(text.encode("utf-8")).hexdigest()}
 
 
@@ -48,7 +49,8 @@ def main():
             post.raise_for_status()
             record = to_record(post.json(), datetime.now(timezone.utc).isoformat())
             records.append(record)
-            print(f"OK {len(record['text'])} chars | {record['published'][:10]} | {record['title'][:60]}")
+            status = "OK" if record["text"] else "NEEDS_OCR" if record["needs_ocr"] else "EMPTY"
+            print(f"{status} {len(record['text'])} chars | {record['published'][:10]} | {record['title'][:60]}")
     OUTPUT.parent.mkdir(parents=True, exist_ok=True)
     with open(OUTPUT, "w", encoding="utf-8") as f:
         for record in records:

@@ -36,3 +36,4 @@
 - Cause: no check for empty text. Why the page has no text is not yet known.
 - Fix: pending (mark empty text as a failure).
 - Lesson: a successful request is not the same as usable content.
+- Problem 21 update: the page is a single scanned image. Fixed: status NEEDS_OCR or EMPTY instead of OK.

@@ -49,3 +49,6 @@ Result of rules on DEV set: accuracy 0.861, macro-F1 0.860, n=36. This is not an
 | `tests/test_fetch_estjt.py` | 12-22 | Prove the cleaning rules. Given by Claude | 2 tests: clean text, keeps source and dates |
 | `src/ingestion/fetch_estjt.py` | 12-22 | Real text for the knowledge base. Given by Claude | Fetches five chosen Estjt articles, cleans them, saves to data/raw (not in git) |
 | `tests/test_fetch_estjt.py` | 12-22 | Prove the cleaning rules. Given by Claude | 2 tests: clean text, keeps source and dates |
+| `src/ingestion/ocr_images.py` | 12-22 | Read the scanned invoice page. Given by Claude | Downloads image-only pages, runs Tesseract (fas), flags low confidence |
+| `tests/test_ocr_images.py` | 12-22 | Prove the OCR parsing. Given by Claude | 2 tests: line grouping, zero confidence |
+| `src/ingestion/fetch_estjt.py` and its test (update) | 12-22 | Fix Problem 21. Given by Claude | Image-only pages are marked NEEDS_OCR |
