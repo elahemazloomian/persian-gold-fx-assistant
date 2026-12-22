@@ -36,3 +36,7 @@
 ## Decision: keep using TGJU for this class project (2026-12-22)
 - Elahe's decision. Known risk: TGJU terms item 18 requires written agreement; we do not have it.
 - Limits: read a price only when asked, show the source, no TGJU text in the knowledge base.
+
+## Decision: keep using TGJU for this class project (2026-12-22)
+- Elahe's decision. Known risk: TGJU terms item 18 requires written agreement; we do not have it.
+- Limits: read a price only when asked, show the source, no TGJU text in the knowledge base.
