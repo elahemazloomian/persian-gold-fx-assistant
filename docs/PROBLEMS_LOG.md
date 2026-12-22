@@ -30,3 +30,9 @@
 - Fix: read_key validates the key and raises BadKey without the content; new test.
 - Lesson: error messages can carry secrets; validate secrets before using them.
 - Note: our first shell check also flagged a good key because it ends with "=". The check was too strict.
+
+## Problem 21: an article with 0 characters was reported as OK (2026-12-22)
+- How found: output of fetch_estjt (invoice article: 0 chars).
+- Cause: no check for empty text. Why the page has no text is not yet known.
+- Fix: pending (mark empty text as a failure).
+- Lesson: a successful request is not the same as usable content.

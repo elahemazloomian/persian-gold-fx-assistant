@@ -40,3 +40,7 @@
 ## Decision: keep using TGJU for this class project (2026-12-22)
 - Elahe's decision. Known risk: TGJU terms item 18 requires written agreement; we do not have it.
 - Limits: read a price only when asked, show the source, no TGJU text in the knowledge base.
+
+## Update: source permission (2026-12-22)
+- As reported by Elahe: the instructor obtained permission from the source site(s). This replaces the open terms conflict.
+- To confirm for the report: which sites and the date of the permission.
