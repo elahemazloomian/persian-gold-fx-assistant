@@ -28,3 +28,7 @@
 - Crawling permission: we review each site's robots file and terms ourselves and give reasons in the report (as reported by Elahe).
 - Open conflict: TGJU robots allows the pages, but the page footer restricts copying content. Terms pages must be read before collecting text.
 - Gmail: use a test account, drafts only, enforced by our Host.
+
+## Finding: source terms (2026-12-22)
+- TGJU terms (https://www.tgju.org/terms, item 18): no copying or use of content, prices or data without written agreement. We have none.
+- Estjt: robots.txt returned 200 and showed no rules; no copy restriction found on the home and about pages (keyword check only). This is not a written permission.
