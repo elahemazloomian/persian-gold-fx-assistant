@@ -37,3 +37,9 @@
 - Fix: pending (mark empty text as a failure).
 - Lesson: a successful request is not the same as usable content.
 - Problem 21 update: the page is a single scanned image. Fixed: status NEEDS_OCR or EMPTY instead of OK.
+
+## Problem 22: OCR dropped a list item and the last lines (2026-12-22)
+- How found: comparing the text with the image. Missing: one bullet and the sentence with the 150,000,000 rial threshold.
+- Cause: unknown. Mean confidence was 83, so confidence did not reveal missing text.
+- Fix: text transcribed from the image with Claude's help, to be checked by Elahe.
+- Lesson: OCR confidence does not measure completeness; a visual review is required.
