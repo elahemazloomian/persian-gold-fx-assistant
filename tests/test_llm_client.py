@@ -1,6 +1,6 @@
 import pytest
 
-from src.llm.client import LLMClient, MissingKey, QuotaExceeded
+from src.llm.client import BadKey, LLMClient, MissingKey, QuotaExceeded
 
 MESSAGES = [{"role": "user", "content": "سلام"}]
 
@@ -52,3 +52,12 @@ def test_missing_key_file_gives_a_clear_error(tmp_path):
     providers = {"p": {"base_url": "x", "key_file": str(tmp_path / "nope"), "daily_limit": 5}}
     with pytest.raises(MissingKey):
         LLMClient(providers, tmp_path / "cache").chat("p", "m", MESSAGES)
+
+
+def test_bad_key_file_is_rejected_without_showing_the_key(tmp_path):
+    client = make_client(tmp_path)
+    (tmp_path / "key").write_text("SECRETVALUE\nhttps://example.org/v1")
+    with pytest.raises(BadKey) as error:
+        client.chat("p", "m", MESSAGES)
+    assert "SECRETVALUE" not in str(error.value)
+    assert client.used_today("p") == 0

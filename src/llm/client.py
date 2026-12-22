@@ -28,6 +28,10 @@ class MissingKey(Exception):
     pass
 
 
+class BadKey(Exception):
+    pass
+
+
 class LLMClient:
     def __init__(self, providers=PROVIDERS, cache_dir=CACHE_DIR, http_post=None, http_get=None):
         self.providers = providers
@@ -39,7 +43,11 @@ class LLMClient:
         path = Path(self.providers[provider]["key_file"]).expanduser()
         if not path.exists():
             raise MissingKey(f"No key file for {provider}: create {path}")
-        return path.read_text(encoding="utf-8").strip()
+        key = path.read_text(encoding="utf-8").strip()
+        # Never put the key itself in this message: errors get pasted into chats and logs.
+        if not key or not key.isascii() or "://" in key or any(c.isspace() for c in key):
+            raise BadKey(f"Bad key file for {provider}: {path} must hold only the key, on one line")
+        return key
 
     def cache_file(self, provider, model, messages, temperature, max_tokens):
         blob = json.dumps([provider, model, messages, temperature, max_tokens], ensure_ascii=False, sort_keys=True)

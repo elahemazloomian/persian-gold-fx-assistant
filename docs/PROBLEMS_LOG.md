@@ -23,3 +23,10 @@
 - How we found it: two identical lines in the crawl output.
 - Fix: removed the duplicate row from docs/SOURCE_REGISTER.csv.
 - Lesson: the register controls the crawler, so a duplicate row means a duplicate request. Check the register after editing it.
+
+## Problem 20: a malformed key file could leak the key (2026-12-22)
+- What: with a URL on a second line, the httpx error message contains the whole header, key included.
+- How found: Claude reproduced it in a sandbox with a fake key and a local server.
+- Fix: read_key validates the key and raises BadKey without the content; new test.
+- Lesson: error messages can carry secrets; validate secrets before using them.
+- Note: our first shell check also flagged a good key because it ends with "=". The check was too strict.
