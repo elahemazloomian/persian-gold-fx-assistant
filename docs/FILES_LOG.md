@@ -37,3 +37,6 @@ Result of rules on DEV set: accuracy 0.861, macro-F1 0.860, n=36. This is not an
 | `src/router/evaluate_llm.py` | 12-22 | Compare LLM routers with rules. Given by Claude | Runs four models on the DEV cases and adds rows to the Phase 1 reports |
 | `tests/test_llm_router.py` | 12-22 | Prove the router rules. Given by Claude | 4 tests: parsing, invalid labels, batch size, order |
 | `reports/phase-1-confusion-llm.csv` (and LLM rows in routes, metrics) | 12-22 | Evidence for the router comparison. Generated | Per-model confusion matrix, per-case results, accuracy, macro-F1, latency on the DEV set |
+| `src/router/jev_router.py` | 12-22 | Jev decision router. Given by Claude | Calls OpenRouter's Decisions API, caches answers, unknown = invalid |
+| `src/router/evaluate_jev.py` | 12-22 | Compare Jev with rules and LLMs. Given by Claude | Runs the DEV cases with a cost cap and adds rows to the Phase 1 reports |
+| `tests/test_jev_router.py` | 12-22 | Prove the Jev rules. Given by Claude | 4 tests: six routes, invalid choice, cache, cost cap |

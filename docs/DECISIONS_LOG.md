@@ -18,3 +18,8 @@
 - OpenRouter free models left out for now: both returned HTTP 429 (cause unconfirmed).
 - 12 questions per request to save quota; latency per question is therefore an average, not a single-call latency.
 - DEV results only guide development; they are not official.
+
+## Decision: use the official Jev model, paid per request (2026-12-22)
+- Options: (A) TypeSafe Jev via OpenRouter, paid; (B) open model Laya on the laptop; (C) larger open models.
+- Choice: A (Elahe's decision: learn the model the project asks for). One test request cost about 0.000009 USD.
+- Fallback: B, clearly labelled as a substitute, if A stops working.
