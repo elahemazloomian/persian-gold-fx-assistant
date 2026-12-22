@@ -41,3 +41,7 @@ Result of rules on DEV set: accuracy 0.861, macro-F1 0.860, n=36. This is not an
 | `src/router/evaluate_jev.py` | 12-22 | Compare Jev with rules and LLMs. Given by Claude | Runs the DEV cases with a cost cap and adds rows to the Phase 1 reports |
 | `tests/test_jev_router.py` | 12-22 | Prove the Jev rules. Given by Claude | 4 tests: six routes, invalid choice, cache, cost cap |
 | `reports/phase-1-confusion-jev.csv` (and Jev rows in routes, metrics) | 12-22 | Evidence for the router comparison. Generated | Confusion matrix, per-case results with confidence, accuracy, latency, cost on the DEV set |
+| `docs/JEV_ROUTER_DESIGN.md` | 12-22 | Required Phase 1 artifact. Written by Claude | Router role, Jev model card, evidence, options, results, limits |
+| `reports/phase-1.md` | 12-22 | Required Phase 1 report. Written by Claude | Metrics, errors, conclusion, how to reproduce |
+| `docs/MODEL_SELECTION.md` | 12-22 | Required artifact. Written by Claude | Candidates per model role and their status |
+| `reports/model-benchmark-evidence.csv` (update) | 12-22 | Add router candidates. Written by Claude | One evidence row per LLM and Jev |
