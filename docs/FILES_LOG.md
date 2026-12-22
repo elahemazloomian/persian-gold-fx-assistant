@@ -45,3 +45,5 @@ Result of rules on DEV set: accuracy 0.861, macro-F1 0.860, n=36. This is not an
 | `reports/phase-1.md` | 12-22 | Required Phase 1 report. Written by Claude | Metrics, errors, conclusion, how to reproduce |
 | `docs/MODEL_SELECTION.md` | 12-22 | Required artifact. Written by Claude | Candidates per model role and their status |
 | `reports/model-benchmark-evidence.csv` (update) | 12-22 | Add router candidates. Written by Claude | One evidence row per LLM and Jev |
+| `src/ingestion/fetch_estjt.py` | 12-22 | Real text for the knowledge base. Given by Claude | Fetches five chosen Estjt articles, cleans them, saves to data/raw (not in git) |
+| `tests/test_fetch_estjt.py` | 12-22 | Prove the cleaning rules. Given by Claude | 2 tests: clean text, keeps source and dates |

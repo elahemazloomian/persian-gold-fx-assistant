@@ -32,3 +32,7 @@
 ## Finding: source terms (2026-12-22)
 - TGJU terms (https://www.tgju.org/terms, item 18): no copying or use of content, prices or data without written agreement. We have none.
 - Estjt: robots.txt returned 200 and showed no rules; no copy restriction found on the home and about pages (keyword check only). This is not a written permission.
+
+## Decision: keep using TGJU for this class project (2026-12-22)
+- Elahe's decision. Known risk: TGJU terms item 18 requires written agreement; we do not have it.
+- Limits: read a price only when asked, show the source, no TGJU text in the knowledge base.
