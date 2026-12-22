@@ -40,3 +40,4 @@ Result of rules on DEV set: accuracy 0.861, macro-F1 0.860, n=36. This is not an
 | `src/router/jev_router.py` | 12-22 | Jev decision router. Given by Claude | Calls OpenRouter's Decisions API, caches answers, unknown = invalid |
 | `src/router/evaluate_jev.py` | 12-22 | Compare Jev with rules and LLMs. Given by Claude | Runs the DEV cases with a cost cap and adds rows to the Phase 1 reports |
 | `tests/test_jev_router.py` | 12-22 | Prove the Jev rules. Given by Claude | 4 tests: six routes, invalid choice, cache, cost cap |
+| `reports/phase-1-confusion-jev.csv` (and Jev rows in routes, metrics) | 12-22 | Evidence for the router comparison. Generated | Confusion matrix, per-case results with confidence, accuracy, latency, cost on the DEV set |

@@ -4,3 +4,4 @@ llm:groq:openai/gpt-oss-120b,"DEV set (own cases, NOT the shared benchmark)",36,
 llm:groq:qwen/qwen3.8-27b,"DEV set (own cases, NOT the shared benchmark)",36,0.944,0.941,118.3,,batches of 12; latency = batch time / questions; 1340 tokens; billing not verified
 llm:requesty:google/gemma-4-31b-it,"DEV set (own cases, NOT the shared benchmark)",36,0.972,0.972,2160.0,,batches of 12; latency = batch time / questions; 3511 tokens; billing not verified
 llm:requesty:nvidia/nemotron-3-ultra-550b-a55b,"DEV set (own cases, NOT the shared benchmark)",36,0.944,0.944,1062.2,,batches of 12; latency = batch time / questions; 4056 tokens; billing not verified
+jev:openrouter:typesafe/jev-1.16-20261216,"DEV set (own cases, NOT the shared benchmark)",36,0.917,0.914,936.9,0.000338,one request per question; cost as reported by OpenRouter
