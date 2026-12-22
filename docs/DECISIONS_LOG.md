@@ -23,3 +23,8 @@
 - Options: (A) TypeSafe Jev via OpenRouter, paid; (B) open model Laya on the laptop; (C) larger open models.
 - Choice: A (Elahe's decision: learn the model the project asks for). One test request cost about 0.000009 USD.
 - Fallback: B, clearly labelled as a substitute, if A stops working.
+
+## Decision: permissions and test account (2026-12-22)
+- Crawling permission: we review each site's robots file and terms ourselves and give reasons in the report (as reported by Elahe).
+- Open conflict: TGJU robots allows the pages, but the page footer restricts copying content. Terms pages must be read before collecting text.
+- Gmail: use a test account, drafts only, enforced by our Host.
