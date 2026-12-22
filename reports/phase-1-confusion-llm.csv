@@ -1,0 +1,25 @@
+router,true \ predicted,rag,quote,calculation,divar,clarification,out_of_scope,invalid
+llm:groq:openai/gpt-oss-120b,rag,6,0,0,0,0,0,0
+llm:groq:openai/gpt-oss-120b,quote,0,6,0,0,0,0,0
+llm:groq:openai/gpt-oss-120b,calculation,0,0,6,0,0,0,0
+llm:groq:openai/gpt-oss-120b,divar,0,0,0,6,0,0,0
+llm:groq:openai/gpt-oss-120b,clarification,2,0,0,0,4,0,0
+llm:groq:openai/gpt-oss-120b,out_of_scope,0,0,0,0,0,6,0
+llm:groq:qwen/qwen3.8-27b,rag,6,0,0,0,0,0,0
+llm:groq:qwen/qwen3.8-27b,quote,0,6,0,0,0,0,0
+llm:groq:qwen/qwen3.8-27b,calculation,0,0,6,0,0,0,0
+llm:groq:qwen/qwen3.8-27b,divar,0,0,0,6,0,0,0
+llm:groq:qwen/qwen3.8-27b,clarification,1,0,0,1,4,0,0
+llm:groq:qwen/qwen3.8-27b,out_of_scope,0,0,0,0,0,6,0
+llm:requesty:google/gemma-4-31b-it,rag,6,0,0,0,0,0,0
+llm:requesty:google/gemma-4-31b-it,quote,0,6,0,0,0,0,0
+llm:requesty:google/gemma-4-31b-it,calculation,0,0,6,0,0,0,0
+llm:requesty:google/gemma-4-31b-it,divar,0,0,0,6,0,0,0
+llm:requesty:google/gemma-4-31b-it,clarification,1,0,0,0,5,0,0
+llm:requesty:google/gemma-4-31b-it,out_of_scope,0,0,0,0,0,6,0
+llm:requesty:nvidia/nemotron-3-ultra-550b-a55b,rag,6,0,0,0,0,0,0
+llm:requesty:nvidia/nemotron-3-ultra-550b-a55b,quote,0,6,0,0,0,0,0
+llm:requesty:nvidia/nemotron-3-ultra-550b-a55b,calculation,0,0,5,0,1,0,0
+llm:requesty:nvidia/nemotron-3-ultra-550b-a55b,divar,0,0,0,6,0,0,0
+llm:requesty:nvidia/nemotron-3-ultra-550b-a55b,clarification,1,0,0,0,5,0,0
+llm:requesty:nvidia/nemotron-3-ultra-550b-a55b,out_of_scope,0,0,0,0,0,6,0

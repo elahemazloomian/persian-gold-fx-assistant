@@ -1,2 +1,6 @@
 router,test_set,n,accuracy,macro_f1,mean_latency_ms,cost_usd,notes
 rules,"DEV set (own cases, NOT the shared benchmark)",36,0.861,0.86,0.0171,0,transparent keyword rules
+llm:groq:openai/gpt-oss-120b,"DEV set (own cases, NOT the shared benchmark)",36,0.944,0.943,194.2,,batches of 12; latency = batch time / questions; 2886 tokens; billing not verified
+llm:groq:qwen/qwen3.8-27b,"DEV set (own cases, NOT the shared benchmark)",36,0.944,0.941,118.3,,batches of 12; latency = batch time / questions; 1340 tokens; billing not verified
+llm:requesty:google/gemma-4-31b-it,"DEV set (own cases, NOT the shared benchmark)",36,0.972,0.972,2160.0,,batches of 12; latency = batch time / questions; 3511 tokens; billing not verified
+llm:requesty:nvidia/nemotron-3-ultra-550b-a55b,"DEV set (own cases, NOT the shared benchmark)",36,0.944,0.944,1062.2,,batches of 12; latency = batch time / questions; 4056 tokens; billing not verified

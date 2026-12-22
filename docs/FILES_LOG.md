@@ -36,3 +36,4 @@ Result of rules on DEV set: accuracy 0.861, macro-F1 0.860, n=36. This is not an
 | `src/router/llm_router.py` | 12-22 | LLM router for Phase 1. Given by Claude | Builds the prompt, sends a batch of questions, reads labels; unknown = invalid |
 | `src/router/evaluate_llm.py` | 12-22 | Compare LLM routers with rules. Given by Claude | Runs four models on the DEV cases and adds rows to the Phase 1 reports |
 | `tests/test_llm_router.py` | 12-22 | Prove the router rules. Given by Claude | 4 tests: parsing, invalid labels, batch size, order |
+| `reports/phase-1-confusion-llm.csv` (and LLM rows in routes, metrics) | 12-22 | Evidence for the router comparison. Generated | Per-model confusion matrix, per-case results, accuracy, macro-F1, latency on the DEV set |
