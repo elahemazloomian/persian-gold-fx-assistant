@@ -55,3 +55,4 @@ Result of rules on DEV set: accuracy 0.861, macro-F1 0.860, n=36. This is not an
 | `src/ingestion/chunkers.py`, `build_kb.py`, `tests/test_chunkers.py` | 12-22 | Phase 0 vector KB and Phase 2 chunkers. Given by Claude | Two chunkers, metadata, Qdrant collections, test queries |
 | `docs/CHUNK_METADATA_SCHEMA.json` | 12-22 | Required artifact. Given by Claude | Rules every chunk must follow |
 | `data/processed/chunks.jsonl`, `reports/phase-0-vector-retrieval.csv` | 12-22 | Generated | Chunks with metadata and retrieval examples |
+| `data/benchmark/benchmark_v1.jsonl`, `docs/BENCHMARK_SCHEMA.md`, `tests/test_benchmark.py` | 12-25 | No shared benchmark exists. Drafted by Claude, human review pending | 33 questions with answers and evidence; 3 consistency tests |

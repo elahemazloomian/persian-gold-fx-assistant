@@ -44,3 +44,7 @@
 ## Update: source permission (2026-12-22)
 - As reported by Elahe: the instructor obtained permission from the source site(s). This replaces the open terms conflict.
 - To confirm for the report: which sites and the date of the permission.
+
+## Decision: write our own benchmark (2026-12-25)
+- No shared benchmark was provided (Elahe asked classmates).
+- Evidence is exact corpus text, so both chunkers are judged fairly. Dev and test splits are separate.
