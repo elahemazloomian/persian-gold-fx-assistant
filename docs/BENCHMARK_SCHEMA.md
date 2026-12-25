@@ -15,4 +15,4 @@ File: data/benchmark/benchmark_v1.jsonl (one JSON object per line). No shared be
 | reviewed | true only after a human checked the item |
 
 ## Limitations
-Drafted with Claude, who also writes the system, so it may be easier than real user questions. Small (33 items), five source documents.
+Drafted with Claude, who also writes the system, so it may be easier than real user questions. Small (35 items): five Estjt articles and one own table fixture.

@@ -43,3 +43,8 @@
 - Cause: unknown. Mean confidence was 83, so confidence did not reveal missing text.
 - Fix: text transcribed from the image with Claude's help, to be checked by Elahe.
 - Lesson: OCR confidence does not measure completeness; a visual review is required.
+
+## Problem 23: Persian text from the PDF came out reversed (2026-12-25)
+- How found: test extraction with pdfplumber.
+- Cause: text is returned in visual order. Fix: reverse Persian cells, keep digit runs.
+- Open limit: the lam-alef ligature can be swapped; the table caption is typed by us.

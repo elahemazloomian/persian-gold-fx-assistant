@@ -1,0 +1,5 @@
+chunker,title_in_embedding,questions,chunks,size_min,size_median,size_max,redundancy,evidence_cut,recall_at_3,recall_at_5,mrr_at_10,missed_at_3
+fixed,False,10,64,86,350.0,350,0.19,1,0.5,0.5,0.463,bm-003 bm-009 bm-011 bm-013 bm-015
+fixed,True,10,64,86,350.0,350,0.19,1,0.5,0.5,0.411,bm-003 bm-009 bm-011 bm-013 bm-015
+structure,False,10,70,26,274.0,350,-0.003,1,0.7,0.7,0.567,bm-003 bm-013 bm-015
+structure,True,10,70,26,274.0,350,-0.003,1,0.6,0.7,0.508,bm-003 bm-011 bm-013 bm-015

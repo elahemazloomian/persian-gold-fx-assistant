@@ -56,3 +56,6 @@ Result of rules on DEV set: accuracy 0.861, macro-F1 0.860, n=36. This is not an
 | `docs/CHUNK_METADATA_SCHEMA.json` | 12-22 | Required artifact. Given by Claude | Rules every chunk must follow |
 | `data/processed/chunks.jsonl`, `reports/phase-0-vector-retrieval.csv` | 12-22 | Generated | Chunks with metadata and retrieval examples |
 | `data/benchmark/benchmark_v1.jsonl`, `docs/BENCHMARK_SCHEMA.md`, `tests/test_benchmark.py` | 12-25 | No shared benchmark exists. Drafted by Claude, human review pending | 33 questions with answers and evidence; 3 consistency tests |
+| `data/benchmark/benchmark_v1.jsonl`, `docs/BENCHMARK_SCHEMA.md`, `tests/test_benchmark.py` | 12-25 | No shared benchmark. Drafted by Claude, review pending | 35 questions with evidence; consistency tests |
+| `src/ingestion/sources.py`, `data/fixtures/karat_table.pdf`, `project_notes.md` | 12-25 | Phase 2 table PDF and Markdown sources (synthetic). Given by Claude | Reads them, fixes reversed Persian |
+| `src/ingestion/evaluate_chunking.py`, `tests/test_phase2.py`, `build_kb.py` update | 12-25 | Compare chunkers. Given by Claude | Recall@k, MRR, sizes, redundancy on DEV questions |

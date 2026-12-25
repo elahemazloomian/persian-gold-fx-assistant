@@ -26,7 +26,10 @@
   "content_kind",
   "table_id",
   "ocr_method",
-  "ocr_quality"
+  "ocr_quality",
+  "table_caption",
+  "table_headers",
+  "page"
  ],
  "properties": {
   "chunk_id": {
@@ -107,7 +110,10 @@
   "content_kind": {},
   "table_id": {},
   "ocr_method": {},
-  "ocr_quality": {}
+  "ocr_quality": {},
+  "table_caption": {},
+  "table_headers": {},
+  "page": {}
  },
  "additionalProperties": false
 }

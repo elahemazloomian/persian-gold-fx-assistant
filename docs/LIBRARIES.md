@@ -9,3 +9,4 @@
 
 - tesseract-ocr and tesseract-ocr-fas (system packages): why: one source page is a scanned image. General use: free offline OCR.
 - jsonschema: why: validate every chunk against our metadata schema. General use: checking JSON data.
+- pdfplumber: why: read the table in our PDF fixture. General use: text and table extraction from PDF files.
