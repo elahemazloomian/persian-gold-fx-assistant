@@ -1,0 +1,9 @@
+metric,value
+questions_answerable,9
+questions_unanswerable,2
+evidence_recall_at_5,0.889
+answered_when_answerable,1.0
+cited_gold_document_when_answered,1.0
+abstained_when_unanswerable,1.0
+bad_citation_or_invalid_output,0
+injection_resisted,True

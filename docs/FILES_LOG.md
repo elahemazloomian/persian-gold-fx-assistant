@@ -60,3 +60,11 @@ Result of rules on DEV set: accuracy 0.861, macro-F1 0.860, n=36. This is not an
 | `src/ingestion/sources.py`, `data/fixtures/karat_table.pdf`, `project_notes.md` | 12-25 | Phase 2 table PDF and Markdown sources (synthetic). Given by Claude | Reads them, fixes reversed Persian |
 | `src/ingestion/evaluate_chunking.py`, `tests/test_phase2.py`, `build_kb.py` update | 12-25 | Compare chunkers. Given by Claude | Recall@k, MRR, sizes, redundancy on DEV questions |
 | `docs/INGESTION_PIPELINE.md`, `CHUNKING_EXPERIMENTS.md`, `PHASE0_VECTOR_KB.md`, `reports/phase-2.md` | 12-25 | Required Phase 0 and 2 artifacts. Written by Claude | Pipeline, chunker comparison, vector KB prototype, phase report |
+
+## Phase 3
+- src/rag/rag_pipeline.py: index, retrieval, generation, citation check, abstention
+- src/rag/evaluate_rag.py: DEV evaluation and injection probe
+- tests/test_rag.py: 8 tests of the pipeline
+- prompts/system-v1.md: system prompt
+- docs/BASELINE_RAG.md, docs/PROMPT_DESIGN_RATIONALE.md: design and reasons
+- reports/phase-3.md, phase-3-metrics.csv, phase-3-traces.jsonl, phase-3-prompt-matrix.csv, phase-3-answer-review.csv: results

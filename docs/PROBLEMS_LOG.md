@@ -48,3 +48,8 @@
 - How found: test extraction with pdfplumber.
 - Cause: text is returned in visual order. Fix: reverse Persian cells, keep digit runs.
 - Open limit: the lam-alef ligature can be swapped; the table caption is typed by us.
+
+## Problem 24: model download looked stuck (2026-12-25)
+- The bar counts files (5/6); the last file is about 2.2 GB. The run was stopped with Ctrl+C and started again with HF_HUB_DISABLE_XET=1; it finished.
+## Problem 25: special case given as general definition (2026-12-25)
+- Demo answer defined the bubble as the negative bubble. Citation check passed. Open; to fix in system-v2.

@@ -48,3 +48,7 @@
 ## Decision: write our own benchmark (2026-12-25)
 - No shared benchmark was provided (Elahe asked classmates).
 - Evidence is exact corpus text, so both chunkers are judged fairly. Dev and test splits are separate.
+
+## Decision: baseline models (2026-12-25)
+- Embedding intfloat/multilingual-e5-large (local), generation openai/gpt-oss-120b (Groq). Public Persian scores for E5 still to be checked.
+- system-v1 stays unchanged after the run; fixes go to system-v2 so both can be compared.
