@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "quote request",
+  "type": "object",
+  "properties": {
+    "asset": {
+      "enum": [
+        "price_dollar_rl",
+        "price_eur",
+        "geram18"
+      ]
+    },
+    "mode": {
+      "enum": [
+        "auto",
+        "live",
+        "fixture"
+      ]
+    }
+  },
+  "required": [
+    "asset"
+  ],
+  "additionalProperties": false
+}

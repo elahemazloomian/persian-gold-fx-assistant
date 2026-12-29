@@ -1,0 +1,9 @@
+{
+  "note": "ARTIFICIAL sample values for tests and outages. Not market prices.",
+  "retrieved_at": "2026-12-14T10:00:00+03:30",
+  "items": {
+    "price_dollar_rl": {"value_rial": 1000000, "volume_unit": "banknote"},
+    "price_eur": {"value_rial": 1200000, "volume_unit": "banknote"},
+    "geram18": {"value_rial": 100000000, "volume_unit": "gram"}
+  }
+}

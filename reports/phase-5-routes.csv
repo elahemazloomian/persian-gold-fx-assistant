@@ -1,0 +1,8 @@
+case_id,expected_route,route,tool,status,mode,calculation_correct
+bm-021,quote,quote,get_quote,ok,live,
+bm-023,calculation,calculation,calculate,ok,,True
+bm-025,calculation,calculation,calculate,ok,,True
+bm-027,divar,divar,search_ads,ok,live,
+p5-01,divar,divar,,clarify,,
+p5-02,calculation,calculation,,clarify,,
+p5-03,out_of_scope,out_of_scope,,out_of_scope,,

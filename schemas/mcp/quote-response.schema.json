@@ -1,0 +1,75 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "quote response",
+  "type": "object",
+  "properties": {
+    "status": {
+      "enum": [
+        "ok",
+        "missing",
+        "invalid_request",
+        "upstream_error"
+      ]
+    },
+    "asset": {
+      "enum": [
+        "price_dollar_rl",
+        "price_eur",
+        "geram18"
+      ]
+    },
+    "label": {
+      "type": "string",
+      "minLength": 1
+    },
+    "value_rial": {
+      "type": "integer"
+    },
+    "value_toman": {
+      "type": "integer"
+    },
+    "volume_unit": {
+      "enum": [
+        "gram",
+        "banknote"
+      ]
+    },
+    "market": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source_url": {
+      "type": "string",
+      "minLength": 1
+    },
+    "retrieved_at": {
+      "type": "string",
+      "minLength": 1
+    },
+    "site_time": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "mode": {
+      "enum": [
+        "live",
+        "fixture"
+      ]
+    },
+    "warnings": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "message": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "status"
+  ],
+  "additionalProperties": false
+}
