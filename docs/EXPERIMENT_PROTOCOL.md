@@ -31,3 +31,7 @@ Small single-author benchmark; differences are indicative only.
 
 ## Changes after first run
 None yet.
+
+### Changes before E5 (written before the run)
+- E6: because of the deadline, Elahe scores a blind fixed-seed sample of 10 judged answers instead of all.
+- E5 rule: adopt v2 only if abstention on unanswerable items and the mean judge scores are not lower than v1.

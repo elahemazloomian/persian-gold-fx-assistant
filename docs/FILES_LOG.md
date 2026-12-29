@@ -68,3 +68,8 @@ Result of rules on DEV set: accuracy 0.861, macro-F1 0.860, n=36. This is not an
 - prompts/system-v1.md: system prompt
 - docs/BASELINE_RAG.md, docs/PROMPT_DESIGN_RATIONALE.md: design and reasons
 - reports/phase-3.md, phase-3-metrics.csv, phase-3-traces.jsonl, phase-3-prompt-matrix.csv, phase-3-answer-review.csv: results
+
+## Phase 4
+- src/rag/compare_embeddings.py (E1), compare_retrieval.py (E2), compare_rewrite.py (E3), compare_rerank.py (E4), compare_prompts.py (E5, E6), experiment.py (shared helpers)
+- tests/test_retrieval.py, test_experiment.py, test_judge.py
+- run_e2.sh, run_e3_e4.sh, run_e5.sh; prompts/system-v2.md; reports/phase-4*

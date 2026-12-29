@@ -1,0 +1,7 @@
+method,questions_group,questions,recall_at_3,recall_at_5,mrr_at_10,ndcg_at_5,median_query_s,missed_at_5,chunks_sha256
+original,original,9,0.889,0.889,0.759,0.792,0.096,bm-003,4e5f83bcda88
+original,added,11,1.0,1.0,0.894,0.921,0.093,,4e5f83bcda88
+original,all,20,0.95,0.95,0.833,0.863,0.094,bm-003,4e5f83bcda88
+rewritten,original,9,0.889,0.889,0.759,0.792,1.366,bm-003,4e5f83bcda88
+rewritten,added,11,0.818,1.0,0.753,0.814,1.698,,4e5f83bcda88
+rewritten,all,20,0.85,0.95,0.756,0.804,1.685,bm-003,4e5f83bcda88

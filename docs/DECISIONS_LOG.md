@@ -52,3 +52,6 @@
 ## Decision: baseline models (2026-12-25)
 - Embedding intfloat/multilingual-e5-large (local), generation openai/gpt-oss-120b (Groq). Public Persian scores for E5 still to be checked.
 - system-v1 stays unchanged after the run; fixes go to system-v2 so both can be compared.
+
+## Decision: Phase 4 winners (2026-12-29)
+Embedding multilingual-e5-large, vector search, original query, no reranker, system-v1 (v2 did not score higher).

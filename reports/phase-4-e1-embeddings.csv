@@ -1,0 +1,7 @@
+model,questions_group,questions,recall_at_3,recall_at_5,mrr_at_10,ndcg_at_5,median_query_s,index_s,chunks,chunks_sha256
+intfloat/multilingual-e5-large,original,9,0.889,0.889,0.759,0.792,0.087,19.5,70,4e5f83bcda88
+intfloat/multilingual-e5-large,added,11,1.0,1.0,0.894,0.921,0.087,19.5,70,4e5f83bcda88
+intfloat/multilingual-e5-large,all,20,0.95,0.95,0.833,0.863,0.087,19.5,70,4e5f83bcda88
+jinaai/jina-embeddings-v3,original,9,0.556,0.778,0.512,0.569,1.929,30.3,70,4e5f83bcda88
+jinaai/jina-embeddings-v3,added,11,0.909,1.0,0.886,0.915,3.004,30.3,70,4e5f83bcda88
+jinaai/jina-embeddings-v3,all,20,0.75,0.9,0.718,0.759,2.192,30.3,70,4e5f83bcda88

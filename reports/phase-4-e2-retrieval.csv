@@ -1,0 +1,10 @@
+method,questions_group,questions,recall_at_3,recall_at_5,mrr_at_10,ndcg_at_5,median_query_s,missed_at_5,chunks_sha256
+vector,original,9,0.889,0.889,0.759,0.792,0.077,bm-003,4e5f83bcda88
+vector,added,11,1.0,1.0,0.894,0.921,0.0772,,4e5f83bcda88
+vector,all,20,0.95,0.95,0.833,0.863,0.0771,bm-003,4e5f83bcda88
+bm25,original,9,0.667,0.778,0.636,0.659,0.0002,bm-003 bm-013,4e5f83bcda88
+bm25,added,11,0.818,0.909,0.705,0.757,0.0002,bm-043,4e5f83bcda88
+bm25,all,20,0.75,0.85,0.674,0.713,0.0002,bm-003 bm-013 bm-043,4e5f83bcda88
+hybrid,original,9,0.778,0.889,0.689,0.739,0.0767,bm-003,4e5f83bcda88
+hybrid,added,11,0.909,0.909,0.812,0.83,0.077,bm-043,4e5f83bcda88
+hybrid,all,20,0.85,0.9,0.757,0.789,0.0769,bm-003 bm-043,4e5f83bcda88

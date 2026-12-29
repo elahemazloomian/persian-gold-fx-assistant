@@ -53,3 +53,7 @@
 - The bar counts files (5/6); the last file is about 2.2 GB. The run was stopped with Ctrl+C and started again with HF_HUB_DISABLE_XET=1; it finished.
 ## Problem 25: special case given as general definition (2026-12-25)
 - Demo answer defined the bubble as the negative bubble. Citation check passed. Open; to fix in system-v2.
+## Problem 26: judge returned no valid scores for 5 answers (2026-12-29)
+- Those answers are unscored; prompts are compared on the 16 questions scored in both. Cause not investigated.
+## Problem 27: general "bubble" question still answered wrongly (bm-047)
+- Both prompts answer instead of abstaining. Open.
