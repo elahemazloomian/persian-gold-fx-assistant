@@ -4,6 +4,7 @@
   python -m src.rag.rag_pipeline ask "question"
 """
 import json
+import os
 import sys
 import time
 from pathlib import Path
@@ -28,7 +29,8 @@ class Retriever:
             embedder = TextEmbedding(EMBED_MODEL)
         if client is None:
             from qdrant_client import QdrantClient
-            client = QdrantClient(path="qdrant_data")
+            url = os.environ.get("QDRANT_URL")  # a server in Docker, a local folder otherwise
+            client = QdrantClient(url=url) if url else QdrantClient(path="qdrant_data")
         self.embedder, self.client = embedder, client
 
     def embed(self, texts, kind):

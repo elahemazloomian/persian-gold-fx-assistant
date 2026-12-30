@@ -3,10 +3,10 @@ qdrant-client
 httpx[socks]
 pysocks
 beautifulsoup4
-httpx[socks]
-pysocks
-beautifulsoup4
 pytest
 jsonschema
 pdfplumber
 mcp==2.4.1
+fastapi
+uvicorn
+tzdata

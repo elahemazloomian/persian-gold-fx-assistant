@@ -1,0 +1,7 @@
+cache_type,call,http,status,mode,cache,latency_ms
+knowledge,1,200,answered,,miss,3088.5
+knowledge,2,200,answered,,hit,8.8
+quote,1,200,ok,live,miss,3297.7
+quote,2,200,ok,live,hit,1.5
+divar,1,200,ok,live,miss,3690.5
+divar,2,200,ok,live,hit,4.9

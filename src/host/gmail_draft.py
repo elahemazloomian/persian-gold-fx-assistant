@@ -21,12 +21,12 @@ async def call_gmail(arguments):
     return result.is_error, result.content[0].text
 
 
-def create_draft(to, subject, body, ask=input, call=None):
+def create_draft(to, subject, body, ask=input, call=None, show=print):
     # Only these three fields exist: no cc, bcc or attachments (a file path could leak private files).
     request = {"to": to, "subject": subject, "body": body}
     if validate.errors_of("gmail-draft-request", request):
         return {"status": "refused", "message": "invalid recipient, subject or body"}
-    print(f"--- پیش‌نویس ---\nبه: {to[0]}\nموضوع: {subject}\n\n{body}\n----------------")
+    show(f"--- پیش‌نویس ---\nبه: {to[0]}\nموضوع: {subject}\n\n{body}\n----------------")
     if ask(f"برای ساختن پیش‌نویس بنویس «{CONFIRM_WORD}»: ").strip().replace("أ", "ا") != "تایید":
         return {"status": "cancelled", "message": "no draft was created"}
     try:

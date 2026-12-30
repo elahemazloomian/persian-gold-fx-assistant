@@ -1,0 +1,10 @@
+.git
+data/raw
+data/cache
+qdrant_data
+*.key
+token*.json
+credentials*.json
+gcp-oauth.keys.json
+.env
+__pycache__
